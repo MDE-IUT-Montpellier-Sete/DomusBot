@@ -1,8 +1,8 @@
 services:
-  discordbot:
-    image: ghcr.io/elite-du-bat-k/elitedubatk:devel
+  domusbot:
+    image: ghcr.io/MDE-IUT-Montpellier-Sete/DomusBot:devel
     build: .
-    container_name: discordbot
+    container_name: domusbot
     restart: unless-stopped
     # Le dossier de travail est le volume ./data : un databasePath relatif (ex. "data.db")
     # y est créé et survit à la recréation du conteneur
