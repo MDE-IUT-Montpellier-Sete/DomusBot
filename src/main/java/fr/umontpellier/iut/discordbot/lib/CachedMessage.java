@@ -1,0 +1,37 @@
+package fr.umontpellier.iut.discordbot.lib;
+
+public class CachedMessage {
+	private final long messageId;
+	private final long channelId;
+	private final long authorId;
+	private final String content;
+	private final long timestamp;
+
+	public CachedMessage(long messageId, long channelId, long authorId, String messageContent, long timestamp) {
+		this.messageId = messageId;
+		this.channelId = channelId;
+		this.authorId = authorId;
+		this.content = messageContent != null ? messageContent : "";
+		this.timestamp = timestamp;
+	}
+
+	public long getMessageId() {
+		return messageId;
+	}
+
+	public long getChannelId() {
+		return channelId;
+	}
+
+	public long getAuthorId() {
+		return authorId;
+	}
+
+	public String getContent() {
+		return content;
+	}
+
+	public long getTimestamp() {
+		return timestamp;
+	}
+}
