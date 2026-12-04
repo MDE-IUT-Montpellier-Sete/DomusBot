@@ -1,6 +1,6 @@
 services:
   domusbot:
-    image: ghcr.io/mde-iut-montpellier-sete/domusbot:devel
+    image: ghcr.io/mde-iut-montpellier-sete/domusbot:latest
     build: .
     container_name: domusbot
     restart: unless-stopped
